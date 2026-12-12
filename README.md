@@ -38,7 +38,7 @@ public/logo/          logos SVG
 | Dónde | Qué hace | Cómo |
 |---|---|---|
 | Hero | Las dos líneas del titular suben desde una máscara al cargar | `motion` `animate` |
-| Hero | Teléfonos, isla de Lyric Island, sello y forma coral se mueven a velocidades distintas al hacer scroll | `useScroll` + `useTransform` |
+| Hero | Teléfonos, isla de LyricIsland, sello y forma coral se mueven a velocidades distintas al hacer scroll | `useScroll` + `useTransform` |
 | Hero | Las ramas de coral se dibujan solas y luego se mecen; las puntas "respiran" | `pathLength` + CSS `sway`/`breathe` |
 | Cinta | Avanza sola y reacciona a la velocidad y dirección del scroll | `useVelocity` + `useAnimationFrame` |
 | Estudio | Las palabras del manifiesto se encienden mientras haces scroll | `<ScrollWords>` |

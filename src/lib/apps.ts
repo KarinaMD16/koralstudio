@@ -37,8 +37,7 @@ export const apps: KoralApp[] = [
   },
   {
     id: "lyric-island",
-    name: "Lyric",
-    nameLight: "Island",
+    name: "LyricIsland",
     description:
       "Letras sincronizadas en tiempo real en una isla flotante sobre tu pantalla. Estilo karaoke, con Spotify, Apple Music, YouTube Music y más. Toma los colores del álbum; sin cuentas ni anuncios.",
     status: "Beta",
@@ -46,7 +45,7 @@ export const apps: KoralApp[] = [
     accent: "#FF4F8B",
     accentSoft: "#FF7AA8",
     onAccent: "dark",
-    cta: { label: "Conocer Lyric Island", href: "https://lyricisland.koralstudio.online" },
+    cta: { label: "Conocer LyricIsland", href: "https://lyricisland.koralstudio.online" },
     visual: "lyric",
   },
   {

@@ -167,7 +167,7 @@ export function LyricPill({ className = "", small = false }: { className?: strin
         style={{ background: "linear-gradient(135deg, #FF4F8B 0 50%, #DD5D4F 50% 100%)" }}
       />
       <div className="min-w-0 text-white">
-        <p className="truncate text-[10px] text-white/50">{small ? "línea anterior de la canción" : "Lyric Island"}</p>
+        <p className="truncate text-[10px] text-white/50">{small ? "línea anterior de la canción" : "LyricIsland"}</p>
         <p className={`truncate font-bold ${small ? "text-[13px]" : "text-sm"}`}>
           <span className="karaoke">{small ? "esta es la línea que suena" : "la letra, justo a tiempo"}</span>
         </p>

@@ -15,7 +15,7 @@ import { useRef } from "react";
 
 const items: { text: string; light?: boolean }[] = [
   { text: "CashTrack" },
-  { text: "Lyric Island" },
+  { text: "LyricIsland" },
   { text: "Sin anuncios raros", light: true },
   { text: "Lectura y escritura" },
   { text: "Privacidad primero", light: true },
