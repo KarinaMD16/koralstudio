@@ -27,7 +27,7 @@ export const apps: KoralApp[] = [
     name: "CashTrack",
     description:
       "Tus finanzas personales sin complicarte: gastos, ingresos, presupuestos y suscripciones. Detecta tus pagos desde las notificaciones del teléfono.",
-    status: "Beta",
+    status: " Disponible",
     platforms: ["Android"],
     accent: "#3F3CF4",
     accentSoft: "#5653FF",
@@ -40,7 +40,7 @@ export const apps: KoralApp[] = [
     name: "LyricIsland",
     description:
       "Letras sincronizadas en tiempo real en una isla flotante sobre tu pantalla. Estilo karaoke, con Spotify, Apple Music, YouTube Music y más. Toma los colores del álbum; sin cuentas ni anuncios.",
-    status: "Beta",
+    status: "Disponible",
     platforms: ["Windows", "Android"],
     accent: "#FF4F8B",
     accentSoft: "#FF7AA8",
