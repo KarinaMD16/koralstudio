@@ -27,7 +27,7 @@ export const apps: KoralApp[] = [
     name: "CashTrack",
     description:
       "Tus finanzas personales sin complicarte: gastos, ingresos, presupuestos y suscripciones. Detecta tus pagos desde las notificaciones del teléfono.",
-    status: " Disponible",
+    status: "Disponible",
     platforms: ["Android"],
     accent: "#3F3CF4",
     accentSoft: "#5653FF",
